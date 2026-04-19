@@ -1,0 +1,119 @@
+[
+  {
+    "questionID": "q1",
+    "question": "Which of the following values would be best represented with a constant?",
+    "code": "",
+    "score": 1,
+    "hint": "A constant is best used for values that do not change throughout the program.",
+    "answers": [
+      {
+        "text": "Player name",
+        "isCorrect": true
+      },
+      {
+        "text": "Player level",
+        "isCorrect": false
+      },
+      {
+        "text": "Player score",
+        "isCorrect": false
+      },
+      {
+        "text": "Player location",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "questionID": "q2",
+    "question": "Which keyword is used to declare a constant?",
+    "code": "",
+    "score": 1,
+    "hint": "The keyword you're looking for is used to declare a value that cannot change after its initial assignment.",
+    "answers": [
+      {
+        "text": "const",
+        "isCorrect": false
+      },
+      {
+        "text": "var",
+        "isCorrect": false
+      },
+      {
+        "text": "let",
+        "isCorrect": true
+      }
+    ]
+  },
+  {
+    "questionID": "q3",
+    "question": "Which keyword is used to declare a variable?",
+    "code": "",
+    "score": 1,
+    "hint": "The keyword used to declare a value that can change is...",
+    "answers": [
+      {
+        "text": "const",
+        "isCorrect": false
+      },
+      {
+        "text": "var",
+        "isCorrect": true
+      },
+      {
+        "text": "let",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "questionID": "q5",
+    "question": "Which of the following declarations will result in a compilation error, and why?",
+    "code": "",
+    "score": 1,
+    "hint": "Attempting to change a value declared as a constant will lead to a compilation error.",
+    "answers": [
+      {
+        "text": "let height: Double = 180.5",
+        "isCorrect": false
+      },
+      {
+        "text": "var age = \"25\"",
+        "isCorrect": false
+      },
+      {
+        "text": "let pi = 3.14\npi = 3.14159",
+        "isCorrect": true
+      },
+      {
+        "text": "var name: String = \"Alice\"",
+        "isCorrect": false
+      }
+    ]
+  },
+  {
+    "questionID": "q6",
+    "question": "Considering the following code, what will be the final value of 'total'?",
+    "code": "var count = 10\ncount += 5\nlet total = count + 2",
+    "score": 1,
+    "hint": "The value of 'count' is incremented before calculating the total.",
+    "answers": [
+      {
+        "text": "15",
+        "isCorrect": false
+      },
+      {
+        "text": "10",
+        "isCorrect": false
+      },
+      {
+        "text": "17",
+        "isCorrect": true
+      },
+      {
+        "text": "Error",
+        "isCorrect": false
+      }
+    ]
+  }
+]
